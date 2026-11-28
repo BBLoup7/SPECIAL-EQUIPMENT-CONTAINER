@@ -1,0 +1,12 @@
+{
+  "manifest": [
+    {
+      "key": "assets/content/items/containers/item_container_special_equipment/item_container_special_equipment.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    }
+  ]
+}

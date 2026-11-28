@@ -1,0 +1,8 @@
+{
+  // Price in roubles (trader price, flea and handbook value)
+  "Price": 750000,
+  "Weight": 0.9,
+  // Prapor, Therapist, Skier, Peacekeeper, Mechanic, Ragman, Jaeger, or a trader id. Empty = not sold.
+  "Trader": "Mechanic",
+  "LoyaltyLevel": 1
+}
